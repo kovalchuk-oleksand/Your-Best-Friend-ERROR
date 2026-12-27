@@ -8,7 +8,7 @@ This mod adds a strange, terrifying entity to your world that can kill you, pass
 
 ⚙️ Requirements
 
-• Minecraft Version: [ВКАЖИ ВЕРСІЮ, НАПРИКЛАД 1.20.1]
+• Minecraft Version: [1.20.1]
 • Mod Loader: Forge
 
 📥 Download & Installation
